@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Hamza — Websites for Small Businesses</title>
+<meta name="description" content="A clean, mobile-friendly website for your small business. Up to 5 pages, call/WhatsApp/order buttons, Google Map and hours — $149 one-time launch price, $75 to start and $74 on delivery.">
+<style>
+  :root{
+    --ink:#14213d; --ink2:#1f2f52; --accent:#f59e0b; --accent2:#d97706;
+    --bg:#fbfaf7; --card:#ffffff; --muted:#5b6472; --line:#e7e2d8; --soft:#fdf3e0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;text-decoration:none}
+  .mark{width:36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800}
+  .nav nav{display:flex;gap:22px;font-size:.95rem}
+  .nav nav a{text-decoration:none;color:var(--muted);font-weight:600}
+  .nav nav a:hover{color:var(--ink)}
+  .hero{background:linear-gradient(150deg,var(--ink) 0%,var(--ink2) 70%);color:#fff;padding:72px 0 64px}
+  .eyebrow{display:inline-block;background:rgba(245,158,11,.16);color:#fbbf24;border:1px solid rgba(245,158,11,.45);padding:5px 14px;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.02em;margin-bottom:20px}
+  h1{font-size:clamp(2rem,5.2vw,3.2rem);line-height:1.14;letter-spacing:-.01em;max-width:760px}
+  h1 .hl{color:var(--accent)}
+  .sub{margin-top:18px;font-size:1.13rem;color:#d6dbe8;max-width:680px}
+  .price-card{margin-top:34px;background:#fff;color:var(--ink);border-radius:18px;padding:26px 28px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+  .price-main{font-size:2.6rem;font-weight:800;line-height:1}
+  .price-main small{font-size:1rem;font-weight:600;color:var(--muted)}
+  .split{color:var(--muted);font-size:1rem;margin-top:6px}
+  .split b{color:var(--ink)}
+  .cta{display:inline-block;background:var(--accent);color:#1a1205;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:12px;font-size:1.02rem}
+  .cta:hover{background:var(--accent2);color:#fff}
+  .cta-note{font-size:.88rem;color:var(--muted);margin-top:8px;text-align:center}
+  section{padding:64px 0}
+  h2{font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+  .lede{color:var(--muted);max-width:680px;margin-bottom:34px;font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card .ic{font-size:1.5rem;margin-bottom:10px}
+  .card h3{font-size:1.08rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.97rem}
+  .demo-tag{display:inline-block;background:var(--soft);color:var(--accent2);border:1px solid #f3ddae;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;counter-reset:step}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative}
+  .step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;left:22px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800}
+  .step h3{margin:10px 0 6px;font-size:1.1rem}
+  .step p{color:var(--muted);font-size:.97rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer;font-size:1.02rem}
+  details p{color:var(--muted);margin-top:10px;font-size:.98rem}
+  .final{background:var(--ink);color:#fff;border-radius:22px;padding:46px 34px;text-align:center}
+  .final h2{color:#fff}
+  .final p{color:#d6dbe8;max-width:560px;margin:0 auto 26px}
+  footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);font-size:.92rem}
+  .foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  @media(max-width:640px){
+    .nav nav{display:none}
+    .hero{padding:52px 0 48px}
+    section{padding:48px 0}
+    .price-card{flex-direction:column;align-items:flex-start}
+    .cta{width:100%;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mark">MH</span> Muhammad Hamza</a>
+    <nav>
+      <a href="#included">What's included</a>
+      <a href="#demos">Demo examples</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Websites for small businesses</span>
+    <h1>A clean website that makes it easy for customers to <span class="hl">find you, call you, and order</span>.</h1>
+    <p class="sub">I'm Muhammad Hamza. I build simple, mobile-friendly websites for local businesses — the kind that answer where you are, when you're open, and what you offer, in seconds.</p>
+    <div class="price-card">
+      <div>
+        <div class="price-main">$149 <small>one-time launch price</small></div>
+        <div class="split"><b>$75 advance</b> to start &nbsp;·&nbsp; <b>$74 on delivery</b> &nbsp;·&nbsp; no monthly website fee from me</div>
+      </div>
+      <div>
+        <a class="cta" href="#contact">Get my website</a>
+        <div class="cta-note">Reply to the email you received</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="included">
+  <div class="wrap">
+    <h2>What's included</h2>
+    <p class="lede">One clear package, built around how customers actually use a local business website.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">📄</div><h3>Up to 5 pages</h3><p>Home, services or menu, about, gallery, and contact — whatever fits your business.</p></div>
+      <div class="card"><div class="ic">📱</div><h3>Mobile-friendly</h3><p>Most customers will find you on a phone. Your site will look right and load fast there.</p></div>
+      <div class="card"><div class="ic">📞</div><h3>Call, WhatsApp &amp; order buttons</h3><p>One-tap buttons so a visitor becomes a call, a message, or an order.</p></div>
+      <div class="card"><div class="ic">📍</div><h3>Google Map &amp; hours</h3><p>Your address, map, and opening hours up front — the two things people look for first.</p></div>
+      <div class="card"><div class="ic">✍️</div><h3>Basic copywriting</h3><p>Send me your details and photos; I'll write clean, clear text for every page.</p></div>
+      <div class="card"><div class="ic">🔁</div><h3>2 revision rounds</h3><p>See the preview, tell me what to change, and I'll refine it — twice included.</p></div>
+      <div class="card"><div class="ic">⏱️</div><h3>3–5 day delivery</h3><p>Delivered within 3–5 days after your content is confirmed.</p></div>
+      <div class="card"><div class="ic">🔑</div><h3>Your domain, your hosting</h3><p>Domain and hosting stay in your name and are paid by you — you own your website outright.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demos" style="padding-top:0">
+  <div class="wrap">
+    <h2>Demo examples</h2>
+    <p class="lede">These are demo builds I made to show the style and quality — clearly labelled as demos, not client work.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="demo-tag">Demo build</span>
+        <h3>Glow Beauty Salon — Demo Website</h3>
+        <p>A salon demo with services, a price list, gallery, location, WhatsApp buttons throughout, and a working WhatsApp booking chatbot (welcome menu, FAQs, booking flow, human transfer).</p>
+      </div>
+      <div class="card">
+        <span class="demo-tag">Demo build</span>
+        <h3>Raheela's Makeup Lounge — Demo Website</h3>
+        <p>A makeup lounge demo with a services price list and a booking chatbot, designed mobile-first so customers can book in a few taps.</p>
+      </div>
+    </div>
+    <p class="lede" style="margin-top:22px;margin-bottom:0">Want to see a demo walkthrough, or a free sample homepage made for your own business? Just reply to my email and I'll send it over.</p>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lede">Three simple steps. You only need to send your details — I handle the rest.</p>
+    <div class="steps">
+      <div class="step"><h3>Send your details</h3><p>Business name, services, photos, hours, phone number, and your preferred domain name. The $75 advance starts the work.</p></div>
+      <div class="step"><h3>Preview in 3–5 days</h3><p>I build your website and send you a preview link. You review it and request changes — 2 revision rounds included.</p></div>
+      <div class="step"><h3>Launch on your domain</h3><p>We connect your domain and hosting (in your name), the site goes live, and the remaining $74 is due on delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p class="lede">Straight answers, no fine print surprises.</p>
+    <details>
+      <summary>How much does it cost in total?</summary>
+      <p>$149 one-time for the website: $75 advance to start, $74 on delivery. Your domain and hosting are separate, stay in your name, and are paid by you directly to the provider — so you always own them.</p>
+    </details>
+    <details>
+      <summary>What do you need from me?</summary>
+      <p>Your business name, services, a few photos, opening hours, phone number, address, and a preferred domain name. If you don't have everything, send what you have and we'll fill the gaps together.</p>
+    </details>
+    <details>
+      <summary>How long does it take?</summary>
+      <p>3–5 days after your content is confirmed. That includes the preview and your revision rounds.</p>
+    </details>
+    <details>
+      <summary>Can I change things after seeing it?</summary>
+      <p>Yes — 2 revision rounds are included. Tell me what you'd like adjusted and I'll update the preview before launch.</p>
+    </details>
+    <details>
+      <summary>Do I own the website?</summary>
+      <p>Yes. The domain and hosting are registered in your name, and the finished website is handed over to you.</p>
+    </details>
+    <details>
+      <summary>What if I want more later?</summary>
+      <p>Extras like a logo, extra pages, booking setup, menu design, or a monthly care plan can be added after your site is live — only if you want them.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2>Ready for a website that works as hard as you do?</h2>
+      <p>Reply to the email you received and tell me a little about your business. I'll confirm the details, and we can start with the $75 advance.</p>
+      <a class="cta" href="#included">See what's included — $149</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>Muhammad Hamza — websites for small businesses</span>
+    <span>Karachi, Pakistan</span>
+  </div>
+</footer>
+
+</body>
+</html>

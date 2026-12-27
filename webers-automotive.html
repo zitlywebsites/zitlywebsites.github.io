@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weber's Automotive Service — Auto Repair in Dayton, OH | Sample Preview</title>
+<meta name="description" content="Sample preview concept for Weber's Automotive Service, a third-generation family auto repair shop in Dayton, Ohio since 1968. Brakes, alignments, diagnostics, transmissions and more.">
+<style>
+  :root{
+    --ink:#141a22;
+    --ink-2:#1d2632;
+    --paper:#f7f5f0;
+    --card:#ffffff;
+    --amber:#e8930c;
+    --amber-dark:#c97a06;
+    --muted:#5b6672;
+    --line:#e4e0d6;
+    --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Sample banner ---------- */
+  .sample-banner{
+    background:#fff3d6;
+    border-bottom:2px dashed var(--amber);
+    color:#6b4a00;
+    text-align:center;
+    font-size:.85rem;
+    font-weight:600;
+    padding:10px 16px;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    background:var(--ink);
+    color:#fff;
+    position:sticky;top:0;z-index:10;
+  }
+  .header-in{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:14px 0;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{
+    width:42px;height:42px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--amber),var(--amber-dark));
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:1.25rem;color:#1a1200;
+  }
+  .brand-name{font-weight:800;font-size:1.05rem;line-height:1.2}
+  .brand-sub{font-size:.75rem;color:#aeb9c6;letter-spacing:.04em;text-transform:uppercase}
+  nav{display:flex;gap:22px;font-size:.92rem;font-weight:600}
+  nav a{text-decoration:none;color:#d7dee8}
+  nav a:hover{color:var(--amber)}
+  @media(max-width:640px){nav{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(232,147,12,.28), transparent 60%),
+      linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 70%);
+    color:#fff;
+    padding:64px 0 72px;
+  }
+  .hero .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:999px;
+    padding:6px 14px;
+    font-size:.82rem;font-weight:700;letter-spacing:.03em;
+    margin-bottom:20px;
+  }
+  .stars{color:var(--amber);letter-spacing:2px}
+  .hero h1{
+    font-size:clamp(2rem,5.4vw,3.4rem);
+    line-height:1.12;font-weight:850;letter-spacing:-.01em;
+    max-width:16ch;
+  }
+  .hero h1 .accent{color:var(--amber)}
+  .hero p.lead{
+    margin-top:18px;font-size:1.08rem;color:#c9d3df;max-width:56ch;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:14px 24px;border-radius:12px;
+    font-weight:750;font-size:1rem;text-decoration:none;
+    transition:transform .12s ease, background .12s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--amber);color:#1a1200}
+  .btn-primary:hover{background:var(--amber-dark);color:#fff}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{border-color:#fff}
+  .hero-note{margin-top:14px;font-size:.82rem;color:#93a3b5}
+
+  /* ---------- Trust strip ---------- */
+  .trust{
+    background:var(--card);
+    border-bottom:1px solid var(--line);
+  }
+  .trust-in{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:8px;padding:22px 0;
+  }
+  .trust-item{display:flex;gap:11px;align-items:flex-start;padding:6px 8px}
+  .trust-item svg{flex:0 0 auto;margin-top:2px}
+  .trust-item b{display:block;font-size:.95rem;line-height:1.3}
+  .trust-item span{font-size:.83rem;color:var(--muted);line-height:1.4;display:block}
+
+  /* ---------- Sections ---------- */
+  section{padding:60px 0}
+  .section-head{max-width:640px;margin-bottom:34px}
+  .section-head .kicker{
+    color:var(--amber-dark);font-weight:800;font-size:.8rem;
+    letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;
+  }
+  .section-head h2{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:820;line-height:1.2}
+  .section-head p{color:var(--muted);margin-top:10px}
+
+  /* ---------- Services ---------- */
+  .services-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px;
+  }
+  .service{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 20px;
+  }
+  .service .icon{
+    width:44px;height:44px;border-radius:11px;
+    background:#fdf1dc;display:flex;align-items:center;justify-content:center;
+    margin-bottom:14px;
+  }
+  .service h3{font-size:1.02rem;font-weight:760;margin-bottom:5px}
+  .service p{font-size:.9rem;color:var(--muted);line-height:1.5}
+
+  /* ---------- Why us ---------- */
+  .why{background:var(--ink);color:#fff}
+  .why .section-head p{color:#aeb9c6}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .why-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:24px 22px;
+  }
+  .why-card .big{font-size:1.7rem;font-weight:850;color:var(--amber);line-height:1.1}
+  .why-card h3{font-size:1.02rem;font-weight:760;margin:10px 0 6px}
+  .why-card p{font-size:.92rem;color:#c0cad6;line-height:1.55}
+
+  /* ---------- Location ---------- */
+  .location-grid{
+    display:grid;grid-template-columns:1fr 1.4fr;gap:22px;align-items:stretch;
+  }
+  @media(max-width:760px){.location-grid{grid-template-columns:1fr}}
+  .location-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;display:flex;flex-direction:column;gap:16px;
+  }
+  .location-card h3{font-size:1.1rem;font-weight:780}
+  .addr{font-size:1.02rem;line-height:1.55}
+  .addr span{color:var(--muted)}
+  .location-card .btn{align-self:flex-start}
+  .map-frame{
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    min-height:300px;background:#e9e6dd;
+  }
+  .map-frame iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,var(--amber),var(--amber-dark));
+    color:#1a1200;text-align:center;padding:56px 0;
+  }
+  .cta h2{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:840;line-height:1.2}
+  .cta p{margin:12px auto 26px;max-width:52ch;font-weight:560}
+  .cta .btn{background:var(--ink);color:#fff}
+  .cta .btn:hover{background:#000}
+  .cta .hero-note{color:rgba(26,18,0,.65)}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:#93a3b5;padding:34px 0;font-size:.88rem}
+  .footer-in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start}
+  footer b{color:#fff}
+  .footer-sample{max-width:560px;line-height:1.55}
+
+  /* ---------- Sticky mobile call bar ---------- */
+  .call-bar{display:none}
+  @media(max-width:640px){
+    .call-bar{
+      display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;
+      background:rgba(20,26,34,.97);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    }
+    .call-bar .btn{flex:1;justify-content:center;padding:13px 10px}
+    body{padding-bottom:74px}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-banner">
+  Sample preview — prepared as a concept, not commissioned or endorsed by Weber's Automotive Service.
+</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#">
+      <span class="brand-mark">W</span>
+      <span>
+        <span class="brand-name">Weber's Automotive Service</span><br>
+        <span class="brand-sub">Dayton, Ohio · Since 1968</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Weber's</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="stars">★★★★★</span> 4.8 rating · 125 customer reviews</span>
+    <h1>Dayton's family auto shop, <span class="accent">trusted since 1968.</span></h1>
+    <p class="lead">
+      Weber's Automotive Service is a third-generation family shop on Linden Avenue.
+      For over 50 years, Dayton drivers have brought us their cars for honest repairs,
+      certified technicians, and service that treats you like a neighbor — because you are one.
+    </p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#" aria-label="Call the shop (placeholder in this sample)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call the shop
+      </a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Weber%27s+Automotive+Service+545+Linden+Ave+Dayton+OH+45403" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get directions
+      </a>
+    </div>
+    <p class="hero-note">545 Linden Ave, Dayton, OH 45403 · Early-bird / night-owl drop-box available</p>
+  </div>
+</div>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <div class="trust-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <div><b>Third-generation family shop</b><span>Family owned and operated since 1968</span></div>
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+      <div><b>ASE Certified</b><span>ACDelco Repair Center technicians</span></div>
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <div><b>Drop-box service</b><span>Early-bird &amp; night-owl key drop</span></div>
+    </div>
+    <div class="trust-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h-2v-6l2-5h9l4 5h3a2 2 0 0 1 2 2v4h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+      <div><b>Local shuttle</b><span>We get you where you need to go</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What we do</div>
+      <h2>Complete auto repair, under one roof</h2>
+      <p>From routine maintenance to major repairs, our certified technicians handle it all — and explain it in plain English before any work begins.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <h3>Brakes</h3>
+        <p>Pads, rotors and full brake-system service to keep you stopping safely.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M4 4h6M4 4v6M20 20h-6M20 20v-6"/></svg></div>
+        <h3>Alignments</h3>
+        <p>Wheel alignment for even tire wear and a straight, steady drive.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18"/></svg></div>
+        <h3>A/C Service</h3>
+        <p>Air-conditioning diagnosis and repair so summer drives stay cool.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3>Electrical Systems</h3>
+        <p>Batteries, starters, alternators and wiring faults, traced and fixed.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>Check-engine lights and drivability problems, pinpointed properly.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 17.7 8.4a8 8 0 1 1-11.4 0L12 2.7z"/></svg></div>
+        <h3>Oil Changes</h3>
+        <p>Routine oil and maintenance service to protect your engine.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.5 8.5 15.5 15.5M18 6v6M6 18v-6"/></svg></div>
+        <h3>Transmissions</h3>
+        <p>Transmission service and repair by experienced hands.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v4a3 3 0 0 0 6 0V3M6 21v-4a3 3 0 0 1 6 0v4M18 3v18"/></svg></div>
+        <h3>Suspension</h3>
+        <p>Shocks, struts and steering components for a smooth, safe ride.</p>
+      </div>
+      <div class="service">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c97a06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+        <h3>Tune-Ups</h3>
+        <p>Scheduled tune-ups to keep your vehicle running at its best.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Why Weber's</div>
+      <h2>A reputation built over three generations</h2>
+      <p>Shops don't last 50+ years by accident. Here's what Dayton drivers count on when they bring their car to Linden Avenue.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="big">1968</div>
+        <h3>Family owned since 1968</h3>
+        <p>Three generations of the Weber family have run this shop. Our name is on the building — and on every repair.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">4.8 ★</div>
+        <h3>125 customer reviews</h3>
+        <p>A 4.8-star rating from 125 reviews, earned one honest repair at a time.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">ASE</div>
+        <h3>Certified technicians</h3>
+        <p>ASE Certified, ACDelco Repair Center — qualified people working on your vehicle.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">Drop-box</div>
+        <h3>Drop-box &amp; shuttle</h3>
+        <p>Drop your keys early or late with our drop-box, and use our local shuttle while we work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCATION ================= -->
+<section id="location">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Find us</div>
+      <h2>On Linden Avenue in Dayton</h2>
+      <p>Easy to reach, easy to drop off — with a key drop-box if you're coming by outside shop hours.</p>
+    </div>
+    <div class="location-grid">
+      <div class="location-card">
+        <h3>Weber's Automotive Service</h3>
+        <p class="addr">
+          545 Linden Ave<br>
+          Dayton, OH 45403<br>
+          <span>Third-generation family shop · Est. 1968</span>
+        </p>
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Weber%27s+Automotive+Service+545+Linden+Ave+Dayton+OH+45403" target="_blank" rel="noopener">Get directions</a>
+        <p style="color:var(--muted);font-size:.9rem">Prefer email? Reach the shop at
+          <a href="mailto:webersautomotive@mechanicnet.com" style="color:var(--amber-dark);font-weight:650">webersautomotive@mechanicnet.com</a>
+        </p>
+      </div>
+      <div class="map-frame">
+        <iframe title="Map — Weber's Automotive Service, 545 Linden Ave, Dayton, OH 45403"
+          src="https://www.google.com/maps?q=Weber%27s%20Automotive%20Service%20545%20Linden%20Ave%20Dayton%20OH%2045403&amp;output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<div class="cta" id="contact">
+  <div class="wrap">
+    <h2>Car trouble? Talk to a shop Dayton has trusted for 50+ years.</h2>
+    <p>Call Weber's Automotive Service, drop your keys in the drop-box, or stop by 545 Linden Ave — we'll take it from there.</p>
+    <a class="btn" href="#" aria-label="Call the shop (placeholder in this sample)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call the shop
+    </a>
+    <p class="hero-note">In this sample preview, the call button is a placeholder — the live version dials the shop directly.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap footer-in">
+    <div>
+      <b>Weber's Automotive Service</b><br>
+      545 Linden Ave, Dayton, OH 45403
+    </div>
+    <p class="footer-sample">
+      Sample preview — prepared as a concept, not commissioned or endorsed by Weber's Automotive Service.
+      Business details shown (name, address, services, rating) are from publicly listed information;
+      the call button is a placeholder in this preview.
+    </p>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn-primary" href="#" aria-label="Call the shop (placeholder in this sample)">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Weber%27s+Automotive+Service+545+Linden+Ave+Dayton+OH+45403" target="_blank" rel="noopener">Directions</a>
+</div>
+
+</body>
+</html>

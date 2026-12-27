@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gateway Auto Clinic — Auto Repair in Kettering, OH | Sample Preview</title>
+<meta name="description" content="Sample preview concept for Gateway Auto Clinic, a family auto repair shop in Kettering, Ohio with ASE-certified technicians.">
+<style>
+:root{--ink:#101820;--ink2:#1b2733;--paper:#f6f4ef;--card:#fff;--accent:#2563eb;--accent2:#1d4ed8;--muted:#5b6672;--line:#e3ded2;--radius:16px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.sample-banner{background:#fff3d6;border-bottom:2px dashed var(--accent);color:#6b4a00;text-align:center;font-size:.85rem;font-weight:600;padding:10px 16px}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;color:#fff}
+.brand-name{font-weight:800;font-size:1.05rem;line-height:1.2}
+.brand-sub{font-size:.75rem;color:#aeb9c6;letter-spacing:.04em;text-transform:uppercase}
+nav{display:flex;gap:22px;font-size:.92rem;font-weight:600}
+nav a{text-decoration:none;color:#d7dee8}nav a:hover{color:var(--accent)}
+@media(max-width:640px){nav{display:none}}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(37,99,235,.30),transparent 60%),linear-gradient(160deg,var(--ink),var(--ink2) 70%);color:#fff;padding:64px 0 72px}
+.eyebrow{display:inline-flex;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:700;margin-bottom:20px}
+.stars{color:#f5b301;letter-spacing:2px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.12;font-weight:850;max-width:17ch}
+.hero h1 .accent{color:var(--accent)}
+.lead{margin-top:18px;font-size:1.08rem;color:#c9d3df;max-width:56ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;padding:14px 24px;border-radius:12px;font-weight:750;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent2)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.hero-note{margin-top:14px;font-size:.82rem;color:#93a3b5}
+.trust{background:var(--card);border-bottom:1px solid var(--line)}
+.trust-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;padding:22px 0}
+.trust-item{padding:6px 8px}.trust-item b{display:block;font-size:.95rem}.trust-item span{font-size:.83rem;color:var(--muted);display:block}
+section{padding:64px 0}
+.kicker{color:var(--accent2);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.2;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .icon{font-size:1.5rem;margin-bottom:10px}
+.card h3{font-size:1.02rem;margin-bottom:6px}
+.card p{font-size:.9rem;color:var(--muted)}
+.dark{background:var(--ink);color:#fff}.dark .sub{color:#b9c4d1}
+.dark .card{background:var(--ink2);border-color:rgba(255,255,255,.12)}.dark .card p{color:#aeb9c6}
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:20px;margin-top:32px}
+@media(max-width:760px){.loc{grid-template-columns:1fr}}
+.loc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.loc-card p{margin-bottom:10px}.loc-card a{color:var(--accent2);font-weight:650}
+iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:var(--radius)}
+.cta-band{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-align:center;padding:56px 20px}
+.cta-band h2{margin:0 0 10px}.cta-band p{opacity:.92;margin-bottom:24px}
+.cta-band .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#93a3b5;padding:36px 0 90px;font-size:.87rem}
+footer b{color:#fff}
+.mobile-bar{display:none}
+@media(max-width:640px){.mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);padding:10px;gap:10px}.mobile-bar a{flex:1;text-align:center;padding:13px;border-radius:10px;font-weight:750;text-decoration:none}.mobile-bar .call{background:var(--accent);color:#fff}.mobile-bar .dir{border:1.5px solid rgba(255,255,255,.4);color:#fff}}
+</style>
+</head>
+<body>
+<div class="sample-banner">Sample preview — prepared as a concept, not commissioned or endorsed by Gateway Auto Clinic. Call buttons are placeholders in this sample.</div>
+<header><div class="wrap header-in">
+<a class="brand" href="#"><span class="brand-mark">G</span><span><span class="brand-name">Gateway Auto Clinic</span><br><span class="brand-sub">Kettering, Ohio</span></span></a>
+<nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#location">Location</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<span class="eyebrow"><span class="stars">★★★★★</span> 4.7 rating · 170 customer reviews</span>
+<h1>Kettering's family auto clinic, <span class="accent">care you can trust</span></h1>
+<p class="lead">Gateway Auto Clinic is a family father-and-son shop on Wilmington Pike — ASE-certified technicians, computer diagnostics, and a nationwide TECH-NET warranty behind the work.</p>
+<div class="ctas">
+<a class="btn btn-primary" href="#">Call the shop</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=4750+Wilmington+Pike%2C+Kettering%2C+OH" target="_blank" rel="noopener">Get directions</a>
+</div>
+<p class="hero-note">4750 Wilmington Pike, Kettering, OH · Sample preview — call button is a placeholder</p>
+</div></div>
+
+<div class="trust"><div class="wrap trust-in"><div class="trust-item"><b>Family father & son shop</b><span>Locally owned on Wilmington Pike</span></div>
+<div class="trust-item"><b>4.7★ · 170 reviews</b><span>Rated by Kettering drivers on Google</span></div>
+<div class="trust-item"><b>ASE-certified technicians</b><span>Qualified service you can verify</span></div>
+<div class="trust-item"><b>TECH-NET warranty</b><span>24 months / 24,000 miles on most parts & labor*</span></div></div></div>
+
+<section id="services"><div class="wrap">
+<p class="kicker">What we do</p>
+<h2>Auto repair services in Kettering</h2>
+<p class="sub">Complete maintenance and repair for cars, trucks and SUVs — from oil and filter service to engine and transmission replacement.</p>
+<div class="grid"><div class="card"><div class="icon">🛡️</div><h3>Preventive Maintenance</h3><p>Scheduled maintenance following manufacturer recommendations.</p></div>
+<div class="card"><div class="icon">🛑</div><h3>Brake Services</h3><p>Brake inspection, repairs and replacements.</p></div>
+<div class="card"><div class="icon">🔧</div><h3>Engine Tune-Up & Replacement</h3><p>Tune-up services through complete engine replacements.</p></div>
+<div class="card"><div class="icon">❄️</div><h3>Cooling & Air Conditioning</h3><p>Cooling system service and full vehicle A/C work.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Computer Diagnostics</h3><p>Diagnostic services for new and late-model cars, trucks and SUVs.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Engine & Transmission</h3><p>Basic service and repairs through full replacements.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Electrical Systems</h3><p>Electrical inspections, maintenance and repairs.</p></div>
+<div class="card"><div class="icon">🛢️</div><h3>Oil & Filter Service</h3><p>Oil and filter maintenance to protect your engine.</p></div></div>
+</div></section>
+
+<section id="why" class="dark"><div class="wrap">
+<p class="kicker">Why Gateway</p>
+<h2>Family shop, professional backing</h2>
+<p class="sub">The personal service of a family shop, with the warranty and roadside assistance of a nationwide TECH-NET Professional Auto Service center.</p>
+<div class="grid"><div class="card"><h3>Father & son</h3><p>A family shop that stands behind its work.</p></div>
+<div class="card"><h3>4.7 stars, 170 reviews</h3><p>One of Kettering's best-rated independent shops.</p></div>
+<div class="card"><h3>Nationwide warranty</h3><p>Most parts and labor covered 24 months or 24,000 miles when traveling.*</p></div>
+<div class="card"><h3>Roadside assistance</h3><p>Complimentary ToYourRescue™ coverage with qualifying service.*</p></div></div>
+</div></section>
+
+<section id="location"><div class="wrap">
+<p class="kicker">Find us</p>
+<h2>Visit the shop</h2>
+<div class="loc">
+<div class="loc-card">
+<p><b>Gateway Auto Clinic</b></p>
+<p>4750 Wilmington Pike, Kettering, OH</p>
+<p>Email: <a href="mailto:gatewayautoclinic@gmail.com">gatewayautoclinic@gmail.com</a></p>
+<p>On Wilmington Pike in Kettering. *Warranty and roadside terms apply — ask the shop for details.</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=4750+Wilmington+Pike%2C+Kettering%2C+OH" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+</div>
+<iframe title="Map to Gateway Auto Clinic" src="https://www.google.com/maps?q=4750+Wilmington+Pike%2C+Kettering%2C+OH&output=embed" loading="lazy"></iframe>
+</div>
+</div></section>
+
+<div class="cta-band" id="contact">
+<h2>Car trouble? Talk to Gateway.</h2>
+<p>Book a visit and get back on the road with confidence.</p>
+<a class="btn" href="#">Call the shop</a>
+</div>
+
+<footer><div class="wrap">
+<p><b>Gateway Auto Clinic</b> · 4750 Wilmington Pike, Kettering, OH · <a href="mailto:gatewayautoclinic@gmail.com" style="color:#d7dee8">gatewayautoclinic@gmail.com</a></p>
+<p style="margin-top:10px">Sample preview — prepared as a concept, not commissioned or endorsed by Gateway Auto Clinic. Details shown are from public listings; call the shop to confirm services.</p>
+</div></footer>
+
+<div class="mobile-bar"><a class="call" href="#">Call the shop</a><a class="dir" href="https://www.google.com/maps/search/?api=1&query=4750+Wilmington+Pike%2C+Kettering%2C+OH" target="_blank" rel="noopener">Directions</a></div>
+</body>
+</html>

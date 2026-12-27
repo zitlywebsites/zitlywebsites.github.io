@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partial to Pie Bakery — Pies &amp; Quiche in Dayton, OH | Sample Preview</title>
+<meta name="description" content="Sample preview concept for Partial to Pie Bakery in Dayton, Ohio. Homemade pies, quiche and other sweet treats from a single-location bakery founded in 2018.">
+<style>
+  :root{
+    --cream:#faf3e7; --paper:#fffaf0; --ink:#33241a; --muted:#75604e;
+    --berry:#7c2d3e; --berry2:#5e1f2e; --gold:#c98a2d; --gold2:#a96f1c;
+    --line:#ecdcc2; --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  .sample-banner{background:#fff3cd;border-bottom:2px dashed var(--gold2);color:#5c4303;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:13px;text-align:center;padding:9px 16px}
+  header{position:sticky;top:0;z-index:20;background:rgba(250,243,231,.96);border-bottom:1px solid var(--line)}
+  .nav{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{font-size:21px;font-weight:700;letter-spacing:.2px}
+  .brand small{display:block;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--berry);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-weight:700}
+  nav.links{display:flex;gap:22px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px}
+  nav.links a{color:var(--ink);text-decoration:none}
+  nav.links a:hover{color:var(--berry)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .hero{padding:64px 0 56px;text-align:center}
+  .pill{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:999px;
+    padding:6px 16px;font-size:14px;margin-bottom:22px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  .pill .stars{color:var(--gold);letter-spacing:2px}
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.12;font-weight:700;max-width:840px;margin:0 auto 18px}
+  h1 em{color:var(--berry)}
+  .hero p.lead{font-size:clamp(16px,2.4vw,20px);color:var(--muted);max-width:660px;margin:0 auto 30px}
+  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  .btn-primary{background:var(--berry);color:#faf3e7}
+  .btn-primary:hover{background:var(--berry2)}
+  .btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .btn-ghost:hover{border-color:var(--berry);color:var(--berry)}
+  .hero-note{margin-top:18px;font-size:13px;color:var(--muted);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  section{padding:56px 0}
+  .kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--berry);font-weight:700;text-align:center;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;margin-bottom:10px}
+  h2{font-size:clamp(26px,4vw,38px);text-align:center;margin-bottom:14px}
+  .sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 36px;font-size:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+  .card .icon{font-size:30px;margin-bottom:12px}
+  .card h3{font-size:19px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .about{background:var(--berry2);color:#f6e8dc}
+  .about .kicker{color:var(--gold)}
+  .about .sub{color:#dfc4bb}
+  .about .card{background:#6d2738;border-color:#84404f}
+  .about .card p{color:#dfc4bb}
+  .loc-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;align-items:stretch}
+  .loc-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+  .loc-card h3{font-size:20px;margin-bottom:10px}
+  .loc-card p{color:var(--muted);margin-bottom:14px}
+  .loc-card a{color:var(--berry)}
+  iframe.map{width:100%;height:100%;min-height:300px;border:1px solid var(--line);border-radius:var(--radius)}
+  .cta-band{background:var(--gold);text-align:center;padding:52px 20px}
+  .cta-band h2{color:#3d2703}
+  .cta-band p{color:#573a08;max-width:580px;margin:0 auto 24px}
+  footer{background:var(--berry2);color:#dfc4bb;padding:36px 20px;text-align:center;font-size:14px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  footer .disclaimer{margin-top:12px;font-size:12.5px;color:#bd9a94}
+  .mobile-bar{display:none}
+  @media(max-width:720px){
+    nav.links{display:none}
+    .loc-grid{grid-template-columns:1fr}
+    body{padding-bottom:64px}
+    .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--berry2)}
+    .mobile-bar a{flex:1;text-align:center;padding:16px 8px;color:#faf3e7;text-decoration:none;font-weight:700;font-size:15px;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .mobile-bar a + a{border-left:1px solid #84404f}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-banner"><strong>Sample preview</strong> — prepared as a concept, not commissioned or endorsed by Partial to Pie Bakery. The pre-order button is a placeholder in this preview.</div>
+
+<header>
+  <div class="nav">
+    <div class="brand"><small>Dayton, Ohio · Since 2018</small>Partial to Pie Bakery</div>
+    <nav class="links">
+      <a href="#menu">Menu Highlights</a>
+      <a href="#preorder">Pre-Orders</a>
+      <a href="#about">Our Story</a>
+      <a href="#location">Location</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="pill"><span class="stars">★★★★★</span> <strong>4.9 rating</strong> · 371 customer reviews</div>
+    <h1>Pies, quiche and <em>other sweet treats</em> — baked fresh in Dayton</h1>
+    <p class="lead">Partial to Pie Bakery's mission is simple: quality fresh baked goods in a warm, inviting environment. One neighbourhood bakery on Shroyer Road, for dine-in and carry-out.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#menu">See Menu Highlights</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=200+Shroyer+Rd+Dayton+OH+45419" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+    <p class="hero-note">200 Shroyer Rd, Dayton, OH 45419</p>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="kicker">From the Bakery Case</div>
+      <h2>Menu Highlights</h2>
+      <p class="sub">Fresh homemade pies, quiche and other baked goods for the community. Ask at the bakery for today's selection.</p>
+      <div class="grid">
+        <div class="card"><div class="icon">🥧</div><h3>Homemade Pies</h3><p>The heart of the bakery — fresh pies made the homemade way.</p></div>
+        <div class="card"><div class="icon">🍳</div><h3>Quiche</h3><p>A savoury side to the case, baked fresh alongside the pies.</p></div>
+        <div class="card"><div class="icon">🧁</div><h3>Other Sweet Treats</h3><p>More baked goods from the case, changing with the bakery's day.</p></div>
+        <div class="card"><div class="icon">🌾</div><h3>Local Ingredients</h3><p>Local farmers and suppliers supported whenever available.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preorder">
+    <div class="wrap">
+      <div class="kicker">Planning Ahead</div>
+      <h2>Special &amp; Pre-Orders</h2>
+      <p class="sub">Need a pie for an occasion? Pre-order details belong right here, one tap away. In this sample preview the button is a placeholder; on the live site it would take customers straight to the pre-order page.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#" aria-disabled="true">Pre-Order (placeholder)</a>
+        <a class="btn btn-ghost" href="mailto:partialtopiebakery@gmail.com">Email the Bakery</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="kicker">Our Story</div>
+      <h2>From a Cottage Kitchen to Shroyer Road</h2>
+      <p class="sub">Founded in 2018, Partial to Pie grew out of Family Traditions Baked Goods — starting as a simple cottage kitchen baking for festivals, events and special orders.</p>
+      <div class="grid">
+        <div class="card"><div class="icon">🏠</div><h3>Single Location</h3><p>One retail bakery in Dayton for both dine-in and carry-out.</p></div>
+        <div class="card"><div class="icon">📖</div><h3>Old Traditions, Reimagined</h3><p>Family traditions kept — and reimagined into new baked goods.</p></div>
+        <div class="card"><div class="icon">💛</div><h3>For the Whole Community</h3><p>Catering to different dietary restrictions and needs is a priority.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="location">
+    <div class="wrap">
+      <div class="kicker">Find Us</div>
+      <h2>Location &amp; Contact</h2>
+      <p class="sub">One front door for pies, quiche and sweet treats.</p>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <h3>Partial to Pie Bakery</h3>
+          <p>200 Shroyer Rd<br>Dayton, OH 45419</p>
+          <p>Questions or a special order?<br>
+          Email us at <a href="mailto:partialtopiebakery@gmail.com">partialtopiebakery@gmail.com</a></p>
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=200+Shroyer+Rd+Dayton+OH+45419" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+        <iframe class="map" title="Map to Partial to Pie Bakery, 200 Shroyer Rd, Dayton, OH 45419" loading="lazy"
+          src="https://www.google.com/maps?q=200+Shroyer+Rd+Dayton+OH+45419&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band" id="contact">
+    <h2>Come say hello on Shroyer Road</h2>
+    <p>Dine in, carry out, or email ahead about a special order — the bakery case is waiting.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:partialtopiebakery@gmail.com">Email the Bakery</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=200+Shroyer+Rd+Dayton+OH+45419" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div><strong>Partial to Pie Bakery</strong> · 200 Shroyer Rd, Dayton, OH 45419 · <a href="mailto:partialtopiebakery@gmail.com" style="color:#e8b34b">partialtopiebakery@gmail.com</a></div>
+  <div class="disclaimer">Sample preview — prepared as a concept, not commissioned or endorsed by Partial to Pie Bakery.</div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="mailto:partialtopiebakery@gmail.com">Email Us</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=200+Shroyer+Rd+Dayton+OH+45419" target="_blank" rel="noopener">Directions</a>
+</div>
+
+</body>
+</html>

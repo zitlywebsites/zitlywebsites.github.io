@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mikes Automotive — Auto Repair in Huber Heights, OH | Sample Preview</title>
+<meta name="description" content="Sample preview concept for Mikes Automotive, a family-owned auto repair shop in Huber Heights, Ohio since 2007.">
+<style>
+:root{--ink:#101820;--ink2:#1b2733;--paper:#f6f4ef;--card:#fff;--accent:#1f7a4d;--accent2:#145c39;--muted:#5b6672;--line:#e3ded2;--radius:16px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.sample-banner{background:#fff3d6;border-bottom:2px dashed var(--accent);color:#6b4a00;text-align:center;font-size:.85rem;font-weight:600;padding:10px 16px}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;color:#fff}
+.brand-name{font-weight:800;font-size:1.05rem;line-height:1.2}
+.brand-sub{font-size:.75rem;color:#aeb9c6;letter-spacing:.04em;text-transform:uppercase}
+nav{display:flex;gap:22px;font-size:.92rem;font-weight:600}
+nav a{text-decoration:none;color:#d7dee8}nav a:hover{color:var(--accent)}
+@media(max-width:640px){nav{display:none}}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(31,122,77,.30),transparent 60%),linear-gradient(160deg,var(--ink),var(--ink2) 70%);color:#fff;padding:64px 0 72px}
+.eyebrow{display:inline-flex;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:700;margin-bottom:20px}
+.stars{color:#f5b301;letter-spacing:2px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.12;font-weight:850;max-width:17ch}
+.hero h1 .accent{color:var(--accent)}
+.lead{margin-top:18px;font-size:1.08rem;color:#c9d3df;max-width:56ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;padding:14px 24px;border-radius:12px;font-weight:750;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent2)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.hero-note{margin-top:14px;font-size:.82rem;color:#93a3b5}
+.trust{background:var(--card);border-bottom:1px solid var(--line)}
+.trust-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;padding:22px 0}
+.trust-item{padding:6px 8px}.trust-item b{display:block;font-size:.95rem}.trust-item span{font-size:.83rem;color:var(--muted);display:block}
+section{padding:64px 0}
+.kicker{color:var(--accent2);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.2;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .icon{font-size:1.5rem;margin-bottom:10px}
+.card h3{font-size:1.02rem;margin-bottom:6px}
+.card p{font-size:.9rem;color:var(--muted)}
+.dark{background:var(--ink);color:#fff}.dark .sub{color:#b9c4d1}
+.dark .card{background:var(--ink2);border-color:rgba(255,255,255,.12)}.dark .card p{color:#aeb9c6}
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:20px;margin-top:32px}
+@media(max-width:760px){.loc{grid-template-columns:1fr}}
+.loc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.loc-card p{margin-bottom:10px}.loc-card a{color:var(--accent2);font-weight:650}
+iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:var(--radius)}
+.cta-band{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-align:center;padding:56px 20px}
+.cta-band h2{margin:0 0 10px}.cta-band p{opacity:.92;margin-bottom:24px}
+.cta-band .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#93a3b5;padding:36px 0 90px;font-size:.87rem}
+footer b{color:#fff}
+.mobile-bar{display:none}
+@media(max-width:640px){.mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);padding:10px;gap:10px}.mobile-bar a{flex:1;text-align:center;padding:13px;border-radius:10px;font-weight:750;text-decoration:none}.mobile-bar .call{background:var(--accent);color:#fff}.mobile-bar .dir{border:1.5px solid rgba(255,255,255,.4);color:#fff}}
+</style>
+</head>
+<body>
+<div class="sample-banner">Sample preview — prepared as a concept, not commissioned or endorsed by Mikes Automotive. Call buttons are placeholders in this sample.</div>
+<header><div class="wrap header-in">
+<a class="brand" href="#"><span class="brand-mark">M</span><span><span class="brand-name">Mikes Automotive</span><br><span class="brand-sub">Huber Heights, Ohio</span></span></a>
+<nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#location">Location</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<span class="eyebrow"><span class="stars">★★★★★</span> 4.6 rating · 123 customer reviews</span>
+<h1>Huber Heights' family auto shop, <span class="accent">trusted since 2007</span></h1>
+<p class="lead">Mikes Automotive is a family and locally owned repair shop serving Huber Heights drivers since 2007 — brakes to transmissions, diagnostics to four-wheel drive, handled by a local team that knows its customers.</p>
+<div class="ctas">
+<a class="btn btn-primary" href="#">Call the shop</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=7581+Brandt+Pike%2C+Huber+Heights%2C+OH" target="_blank" rel="noopener">Get directions</a>
+</div>
+<p class="hero-note">7581 Brandt Pike, Huber Heights, OH · Sample preview — call button is a placeholder</p>
+</div></div>
+
+<div class="trust"><div class="wrap trust-in"><div class="trust-item"><b>Family owned since 2007</b><span>Locally owned and operated in Huber Heights</span></div>
+<div class="trust-item"><b>4.6★ · 123 reviews</b><span>Rated by local drivers on Google</span></div>
+<div class="trust-item"><b>4WD focus</b><span>Manual & automatic transmission experience</span></div>
+<div class="trust-item"><b>Full-service repair</b><span>Brakes, engine, electrical, tires & more</span></div></div></div>
+
+<section id="services"><div class="wrap">
+<p class="kicker">What we do</p>
+<h2>Auto repair services in Huber Heights</h2>
+<p class="sub">From everyday brake and tire work to engine, transmission and electrical repairs — including manual and automatic transmissions, with a focus on four-wheel drive models.</p>
+<div class="grid"><div class="card"><div class="icon">🛑</div><h3>Brake Repairs</h3><p>Brake service and repair to keep every stop safe and confident.</p></div>
+<div class="card"><div class="icon">🔧</div><h3>Engine Repairs</h3><p>Engine diagnostics and repair for drivability problems big and small.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Transmission & Drivetrain</h3><p>Manual and automatic transmission service, with a focus on four-wheel drive models.</p></div>
+<div class="card"><div class="icon">🧭</div><h3>Suspension & Alignment</h3><p>Suspension and alignment work for a smooth, straight ride.</p></div>
+<div class="card"><div class="icon">❄️</div><h3>Heating & Air Conditioning</h3><p>Heating and A/C repairs for Ohio summers and winters alike.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Electrical Systems</h3><p>Electrical system service and diagnostics.</p></div>
+<div class="card"><div class="icon">🛞</div><h3>Tire Repairs</h3><p>Tire repair service to get you rolling again.</p></div>
+<div class="card"><div class="icon">🩺</div><h3>Diagnostics</h3><p>Pinpointing the real cause before parts get replaced.</p></div></div>
+</div></section>
+
+<section id="why" class="dark"><div class="wrap">
+<p class="kicker">Why Mikes</p>
+<h2>A local shop, not a chain counter</h2>
+<p class="sub">Nearly two decades serving Huber Heights — the kind of shop where the reputation is built one neighbor at a time.</p>
+<div class="grid"><div class="card"><h3>Since 2007</h3><p>Family and locally owned, serving the Huber Heights community.</p></div>
+<div class="card"><h3>4.6 stars, 123 reviews</h3><p>A track record local drivers can check before they call.</p></div>
+<div class="card"><h3>Four-wheel drive focus</h3><p>Transmission and drivetrain work, manual and automatic.</p></div>
+<div class="card"><h3>One shop for it all</h3><p>Brakes, suspension, A/C, electrical, tires and diagnostics under one roof.</p></div></div>
+</div></section>
+
+<section id="location"><div class="wrap">
+<p class="kicker">Find us</p>
+<h2>Visit the shop</h2>
+<div class="loc">
+<div class="loc-card">
+<p><b>Mikes Automotive</b></p>
+<p>7581 Brandt Pike, Huber Heights, OH</p>
+<p>Email: <a href="mailto:mikesauto497@aol.com">mikesauto497@aol.com</a></p>
+<p>On Brandt Pike in Huber Heights — tap directions for the quickest route.</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=7581+Brandt+Pike%2C+Huber+Heights%2C+OH" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+</div>
+<iframe title="Map to Mikes Automotive" src="https://www.google.com/maps?q=7581+Brandt+Pike%2C+Huber+Heights%2C+OH&output=embed" loading="lazy"></iframe>
+</div>
+</div></section>
+
+<div class="cta-band" id="contact">
+<h2>Car trouble? Talk to Mikes.</h2>
+<p>Tell us what your vehicle is doing, and we'll take it from there.</p>
+<a class="btn" href="#">Call the shop</a>
+</div>
+
+<footer><div class="wrap">
+<p><b>Mikes Automotive</b> · 7581 Brandt Pike, Huber Heights, OH · <a href="mailto:mikesauto497@aol.com" style="color:#d7dee8">mikesauto497@aol.com</a></p>
+<p style="margin-top:10px">Sample preview — prepared as a concept, not commissioned or endorsed by Mikes Automotive. Details shown are from public listings; call the shop to confirm services.</p>
+</div></footer>
+
+<div class="mobile-bar"><a class="call" href="#">Call the shop</a><a class="dir" href="https://www.google.com/maps/search/?api=1&query=7581+Brandt+Pike%2C+Huber+Heights%2C+OH" target="_blank" rel="noopener">Directions</a></div>
+</body>
+</html>
