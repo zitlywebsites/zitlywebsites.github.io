@@ -1,8 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seven Spa Dayton — Sample Preview</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Arial,sans-serif;background:#17181c;color:#e8e2d4}.samplebar{background:#c8a96a;color:#17181c;text-align:center;padding:10px;font-size:14px;font-weight:700}
-.hero{padding:72px 8vw;text-align:left}h1{font-size:clamp(40px,7vw,78px);margin:0;font-weight:300;letter-spacing:3px;text-transform:uppercase}h1 span{color:#c8a96a}.tag{font-size:21px;max-width:620px;line-height:1.5}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;background:#c8a96a;margin:0 8vw}.col{background:#1f2026;padding:34px}.col h3{color:#c8a96a;letter-spacing:2px;text-transform:uppercase}
-.visit{padding:44px 8vw 64px}.call{display:inline-block;border:2px solid #c8a96a;color:#c8a96a;padding:15px 26px;text-decoration:none;font-weight:800;letter-spacing:1px}</style></head><body>
-<div class="samplebar">Sample preview — not commissioned or endorsed by Seven Spa Dayton. Built to show a possible homepage direction.</div><section class="hero"><h1>Seven <span>Spa</span></h1><p class="tag">More than grooming. A better way to take care of yourself — a private men's spa in Kettering for grooming, manicures, pedicures, facials, massage and restorative treatments.</p><a class="call" href="tel:+19377237775">CALL 937-723-7775</a></section>
-<section class="cols"><div class="col"><h3>Hair &amp; Beard</h3><p>The cut and the beard are the first thing people see. Precision, structure, no guesswork.</p></div><div class="col"><h3>Hand &amp; Foot</h3><p>The parts of you that work the hardest get the least attention.</p></div><div class="col"><h3>Wellness</h3><p>Facials, massage and restorative treatments in a calm, refined setting.</p></div></section>
-<section class="visit"><p>5600 Kentshire Drive #207, Kettering, Ohio 45440<br>sevenspadayton@gmail.com</p><a class="call" href="tel:+19377237775">CALL 937-723-7775</a></section></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven Spa Dayton — Sample Preview</title><style>:root{--font:'Trebuchet MS',Arial,sans-serif;--bg:#17181c;--ink:#e8e2d4;--card:#1f2026;--line:#33343d;--accent:#c8a96a;--accent2:#c8a96a;--badgeink:#17181c;--bar:#c8a96a;--barink:#17181c;--hero:linear-gradient(150deg,#17181c 40%,#3a3222);--heroink:#e8e2d4;--glow:#c8a96a44;--glow2:#c8a96a22;--radius:4px;--case:uppercase}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);padding-bottom:84px;overflow-x:hidden}
+.samplebar{background:var(--bar);color:var(--barink);text-align:center;padding:10px 14px;font-size:13px;font-weight:700;position:relative;z-index:5}
+.offer{background:var(--accent);color:#fff;text-align:center;padding:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.hero{position:relative;padding:64px 7vw 56px;background:var(--hero);color:var(--heroink);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 80% 20%,var(--glow) 0,transparent 34%),radial-gradient(circle at 10% 90%,var(--glow2) 0,transparent 30%);animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+.hero>*{position:relative;z-index:2}.badge{display:inline-block;background:var(--accent2);color:var(--badgeink,#111);padding:7px 14px;border-radius:999px;font-weight:900;font-size:13px;letter-spacing:.1em}
+h1{font-size:clamp(42px,9vw,92px);line-height:.95;margin:18px 0;text-transform:var(--case,none)}
+.tag{font-size:clamp(17px,2.6vw,22px);max-width:620px;line-height:1.55;opacity:.94}
+.call{display:inline-block;background:var(--accent);color:#fff;padding:17px 30px;border-radius:var(--radius);text-decoration:none;font-weight:900;font-size:19px;margin-top:26px;box-shadow:0 14px 34px #0005;transition:.25s}
+.call:hover{transform:translateY(-3px) scale(1.02)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.stat{background:#ffffff1c;backdrop-filter:blur(6px);border:1px solid #ffffff33;border-radius:16px;padding:14px 18px;min-width:130px}.stat b{font-size:26px;display:block}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:13px 0;font-weight:900;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 22s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:52px 7vw}h2{font-size:clamp(28px,5vw,44px);margin-bottom:8px}.lead{opacity:.8;max-width:640px;line-height:1.6;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 20px 40px #0002}
+.card .ic{font-size:36px;display:block;margin-bottom:12px}.card b{font-size:19px;display:block;margin-bottom:7px}.card p{line-height:1.55;opacity:.82}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px #0003}
+@media(max-width:640px){.ba{grid-template-columns:1fr}}
+.ba>div{padding:34px}.before{background:#2a2a2e;color:#b9b9c0;font-family:Georgia,serif}.after{background:var(--hero);color:var(--heroink)}
+.ba h3{letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin-bottom:16px}.ba li{margin:11px 0;line-height:1.5;list-style:none}.ba li:before{content:"✕ ";color:#ff6b6b;font-weight:900}.after li:before{content:"✓ ";color:var(--accent2)}
+.book{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px;box-shadow:0 24px 50px #0002}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}.chip{border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:11px 17px;border-radius:999px;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.book .sum{background:var(--bg);border:1px dashed var(--accent);border-radius:16px;padding:18px;line-height:1.6}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.visit .card p{font-size:17px}
+.stars{font-size:34px;color:#f5a623;letter-spacing:4px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:10px}
+.sticky a{flex:1;text-align:center;padding:17px;border-radius:16px;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 16px 36px #0006}
+.sticky .c1{background:var(--accent);color:#fff}.sticky .c2{background:#25d366;color:#fff;flex:.55}
+footer{text-align:center;padding:26px 7vw 10px;opacity:.65;font-size:13px;line-height:1.7}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+.price{font-size:44px;font-weight:900;color:var(--accent)}
+</style></head><body>
+<div class="samplebar">Sample preview — not commissioned or endorsed by Seven Spa Dayton. A concept homepage to show what's possible.</div>
+<div class="offer">🥃 A private men’s spa · Kettering</div>
+<header class="hero"><span class="badge">PRIVATE MEN’S SPA · KETTERING</span><h1>Seven <span style="color:var(--accent)">Spa</span></h1><p class="tag">More than grooming. A better way to take care of yourself — a private men’s spa for grooming, manicures, pedicures, facials, massage and restorative treatments.</p>
+<a class="call" href="tel:+19377237775">📞 Call 937-723-7775</a><div class="stats"><div class="stat"><b>Private</b>men-only setting</div><div class="stat"><b>6</b>treatment types</div><div class="stat"><b>1 tap</b>to reserve</div></div></header>
+<div class="marquee"><div>Hair & Beard ✦ Hand & Foot ✦ Facials ✦ Massage ✦ Restorative TreatmentsHair & Beard ✦ Hand & Foot ✦ Facials ✦ Massage ✦ Restorative Treatments ✦&nbsp;</div></div>
+<section><h2 class="rv">The full reset.</h2><p class="lead rv">Hair, hands, feet, face, body — everything handled in one calm, refined setting:</p><div class="grid"><div class="card rv"><span class="ic">✂️</span><b>Hair &amp; Beard</b><p>The cut and the beard are the first thing people see. Precision, structure, no guesswork.</p></div><div class="card rv"><span class="ic">✋</span><b>Hand &amp; Foot</b><p>The parts of you that work the hardest get the least attention. Not here.</p></div><div class="card rv"><span class="ic">🧖</span><b>Facials</b><p>Skin reset in a calm, private room.</p></div><div class="card rv"><span class="ic">💆</span><b>Massage</b><p>Switch off properly.</p></div><div class="card rv"><span class="ic">🌿</span><b>Restorative Treatments</b><p>Treatments built around recovery, not rush.</p></div></div></section>
+<section><h2 class="rv">Same shop. Two first impressions.</h2><p class="lead rv">This is the difference a homepage like this makes when a new customer finds you on their phone.</p>
+<div class="ba rv"><div class="before"><h3>😕 What visitors see today</h3><ul><li>Only two service headings, no menu</li><li>No hours shown anywhere</li><li>A typo dulls the premium first impression</li></ul></div>
+<div class="after"><h3>✨ With a homepage like this</h3><ul><li>Full treatment menu, beautifully laid out</li><li>Private-spa story told in one screen</li><li>Reserve demo, then one tap to call</li></ul></div></div></section>
+<section><h2 class="rv">Reserve your reset</h2><p class="lead rv">Try it — this is a live demo of how booking could feel. Pick a service, a day and a time:</p>
+<div class="book rv"><b>1 · Choose a service</b><div class="chips" data-k="service"><button class="chip" type="button">Hair & beard</button><button class="chip" type="button">Hand & foot</button><button class="chip" type="button">Facial</button><button class="chip" type="button">Massage</button></div><b>2 · Pick a day</b><div class="chips" data-k="day"><button class="chip" type="button">Tue</button><button class="chip" type="button">Wed</button><button class="chip" type="button">Thu</button><button class="chip" type="button">Fri</button><button class="chip" type="button">Sat</button></div><b>3 · Pick a time</b><div class="chips" data-k="time"><button class="chip" type="button">10:00am</button><button class="chip" type="button">12:00pm</button><button class="chip" type="button">2:00pm</button><button class="chip" type="button">4:00pm</button></div>
+<div class="sum" id="sum">Your picks will show here. Demo only — final booking is confirmed by phone.</div>
+<a class="call" href="tel:+19377237775">📞 Confirm by phone · 937-723-7775</a></div></section>
+
+<section><h2 class="rv">Visit us</h2><div class="visit">
+<div class="card rv"><span class="ic">📍</span><b>Find us</b><p>5600 Kentshire Drive #207<br>Kettering, Ohio 45440</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Seven+Spa+5600+Kentshire+Drive+Kettering+OH+45440" target="_blank" rel="noopener">Open in Google Maps →</a></p></div>
+<div class="card rv"><span class="ic">🕐</span><b>Hours</b><p>Call for today’s hours<br>and availability</p></div>
+<div class="card rv"><span class="ic">📞</span><b>Talk to us</b><p>937-723-7775<br>sevenspadayton@gmail.com</p></div></div></section>
+<footer>Sample preview built to show a possible homepage direction. Details shown are from the business's public listings — confirm services and availability with Seven Spa Dayton directly.</footer>
+<div class="sticky"><a class="c1" href="tel:+19377237775">📞 Call 937-723-7775</a><a class="c2" href="#top" onclick="window.scrollTo({top:document.body.scrollHeight*.55,behavior:'smooth'});return false">Book demo</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+let pick={};
+document.querySelectorAll('.chips').forEach(g=>{g.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
+g.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');pick[g.dataset.k]=b.textContent;
+const s=document.getElementById('sum');s.innerHTML='You picked: <b>'+(pick.service||'—')+'</b> · <b>'+(pick.day||'—')+'</b> · <b>'+(pick.time||'—')+'</b><br>Demo only — tap Call below and the shop confirms your spot in seconds.';});});
+</script></body></html>

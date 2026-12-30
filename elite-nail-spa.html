@@ -1,8 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elite Nail Spa — Sample Preview</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#fbf6ee;color:#4a3520}.samplebar{background:#4a3520;color:#f7e8c9;text-align:center;padding:10px;font-family:Arial;font-size:14px}
-.hero{text-align:center;padding:64px 7vw 30px}h1{font-size:clamp(42px,8vw,84px);font-weight:400;margin:0}.rule{width:90px;height:2px;background:#c39a3b;margin:22px auto}.sub{font-style:italic;font-size:20px}
-.menu{max-width:880px;margin:20px auto;padding:0 24px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}.menu h3{letter-spacing:2px;text-transform:uppercase;font-size:15px;color:#a67c2e}.menu li{margin:8px 0}
-.visit{text-align:center;padding:20px 7vw 60px}.call{display:inline-block;background:#4a3520;color:#f7e8c9;padding:16px 28px;border-radius:999px;text-decoration:none;font-family:Arial;font-weight:700}</style></head><body>
-<div class="samplebar">Sample preview — not commissioned or endorsed by Elite Nail Spa. Built to show a possible homepage direction.</div><section class="hero"><h1>Elite Nail Spa</h1><div class="rule"></div><p class="sub">Luxury nail services with expert techniques and creative design, in a relaxing spa atmosphere.</p><a class="call" href="tel:+19374338442">Call to book · 937-433-8442</a></section>
-<section class="menu"><div><h3>Manicures</h3><ul><li>Basic · Deluxe · Royal · Gel</li><li>Pink &amp; White</li><li>Acrylic &amp; Acrylic Gel</li><li>Dip Powder</li></ul></div><div><h3>Spa Pedicures</h3><ul><li>Spa Pedicure</li><li>Deluxe Spa Pedicure</li><li>Royal Spa Pedicure</li><li>Diamond Spa Pedicure</li></ul></div><div><h3>More</h3><ul><li>Waxing services</li><li>Group events — parties &amp; celebrations</li></ul></div></section>
-<section class="visit"><p>9338 Dayton Lebanon Pike, Dayton, OH 45458<br>Mon–Fri 10am–7:30pm · Sat 10am–7pm · Sun 11:30am–5:30pm</p><a class="call" href="tel:+19374338442">Call 937-433-8442</a></section></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elite Nail Spa — Sample Preview</title><style>:root{--font:Georgia,serif;--bg:#fbf6ee;--ink:#4a3520;--card:#fffdf8;--line:#ecdfc6;--accent:#a67c2e;--accent2:#f3d9a4;--badgeink:#4a3520;--bar:#4a3520;--barink:#f7e8c9;--hero:radial-gradient(circle at 50% 0,#f7e8c9,#fbf6ee 70%);--heroink:#4a3520;--glow:#c39a3b44;--glow2:#e8b4b844;--radius:999px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);padding-bottom:84px;overflow-x:hidden}
+.samplebar{background:var(--bar);color:var(--barink);text-align:center;padding:10px 14px;font-size:13px;font-weight:700;position:relative;z-index:5}
+.offer{background:var(--accent);color:#fff;text-align:center;padding:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.hero{position:relative;padding:64px 7vw 56px;background:var(--hero);color:var(--heroink);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 80% 20%,var(--glow) 0,transparent 34%),radial-gradient(circle at 10% 90%,var(--glow2) 0,transparent 30%);animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+.hero>*{position:relative;z-index:2}.badge{display:inline-block;background:var(--accent2);color:var(--badgeink,#111);padding:7px 14px;border-radius:999px;font-weight:900;font-size:13px;letter-spacing:.1em}
+h1{font-size:clamp(42px,9vw,92px);line-height:.95;margin:18px 0;text-transform:var(--case,none)}
+.tag{font-size:clamp(17px,2.6vw,22px);max-width:620px;line-height:1.55;opacity:.94}
+.call{display:inline-block;background:var(--accent);color:#fff;padding:17px 30px;border-radius:var(--radius);text-decoration:none;font-weight:900;font-size:19px;margin-top:26px;box-shadow:0 14px 34px #0005;transition:.25s}
+.call:hover{transform:translateY(-3px) scale(1.02)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.stat{background:#ffffff1c;backdrop-filter:blur(6px);border:1px solid #ffffff33;border-radius:16px;padding:14px 18px;min-width:130px}.stat b{font-size:26px;display:block}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:13px 0;font-weight:900;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 22s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:52px 7vw}h2{font-size:clamp(28px,5vw,44px);margin-bottom:8px}.lead{opacity:.8;max-width:640px;line-height:1.6;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 20px 40px #0002}
+.card .ic{font-size:36px;display:block;margin-bottom:12px}.card b{font-size:19px;display:block;margin-bottom:7px}.card p{line-height:1.55;opacity:.82}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px #0003}
+@media(max-width:640px){.ba{grid-template-columns:1fr}}
+.ba>div{padding:34px}.before{background:#2a2a2e;color:#b9b9c0;font-family:Georgia,serif}.after{background:var(--hero);color:var(--heroink)}
+.ba h3{letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin-bottom:16px}.ba li{margin:11px 0;line-height:1.5;list-style:none}.ba li:before{content:"✕ ";color:#ff6b6b;font-weight:900}.after li:before{content:"✓ ";color:var(--accent2)}
+.book{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px;box-shadow:0 24px 50px #0002}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}.chip{border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:11px 17px;border-radius:999px;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.book .sum{background:var(--bg);border:1px dashed var(--accent);border-radius:16px;padding:18px;line-height:1.6}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.visit .card p{font-size:17px}
+.stars{font-size:34px;color:#f5a623;letter-spacing:4px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:10px}
+.sticky a{flex:1;text-align:center;padding:17px;border-radius:16px;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 16px 36px #0006}
+.sticky .c1{background:var(--accent);color:#fff}.sticky .c2{background:#25d366;color:#fff;flex:.55}
+footer{text-align:center;padding:26px 7vw 10px;opacity:.65;font-size:13px;line-height:1.7}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+.price{font-size:44px;font-weight:900;color:var(--accent)}
+</style></head><body>
+<div class="samplebar">Sample preview — not commissioned or endorsed by Elite Nail Spa. A concept homepage to show what's possible.</div>
+<div class="offer">💅 Luxury nails · Spa pedicures · Group events &amp; parties</div>
+<header class="hero"><span class="badge">DAYTON · LUXURY NAIL SPA</span><h1>Elite<br>Nail Spa</h1><p class="tag">Luxury nail services with expert techniques and creative design, in a relaxing spa atmosphere. Pick your treat below — booking takes one tap.</p>
+<a class="call" href="tel:+19374338442">📞 Call 937-433-8442</a><div class="stats"><div class="stat"><b>4</b>manicure levels</div><div class="stat"><b>Diamond</b>top spa pedicure</div><div class="stat"><b>7 days</b>open every week</div></div></header>
+<div class="marquee"><div>Manicures ✦ Gel & Dip Powder ✦ Diamond Spa Pedicure ✦ Waxing ✦ Group PartiesManicures ✦ Gel & Dip Powder ✦ Diamond Spa Pedicure ✦ Waxing ✦ Group Parties ✦&nbsp;</div></div>
+<section><h2 class="rv">The menu, made simple.</h2><p class="lead rv">From a quick refresh to the full diamond treatment — here is the range at a glance:</p><div class="grid"><div class="card rv"><span class="ic">💅</span><b>Manicures</b><p>Basic · Deluxe · Royal · Gel — pick your level of pamper.</p></div><div class="card rv"><span class="ic">🤍</span><b>Pink &amp; White</b><p>The classic clean look, done precisely.</p></div><div class="card rv"><span class="ic">✨</span><b>Acrylic &amp; Dip Powder</b><p>Acrylic, acrylic gel and dip powder options.</p></div><div class="card rv"><span class="ic">🦶</span><b>Spa Pedicures</b><p>Spa · Deluxe · Royal · Diamond spa pedicure.</p></div><div class="card rv"><span class="ic">🌸</span><b>Waxing</b><p>Waxing services to finish the look.</p></div><div class="card rv"><span class="ic">🎉</span><b>Group Events</b><p>Parties &amp; celebrations welcome — bring the group.</p></div></div></section>
+<section><h2 class="rv">Same shop. Two first impressions.</h2><p class="lead rv">This is the difference a homepage like this makes when a new customer finds you on their phone.</p>
+<div class="ba rv"><div class="before"><h3>😕 What visitors see today</h3><ul><li>Service names with no guidance on what is included</li><li>Opening hours printed twice on one page</li><li>A first-time client has to guess what to book</li></ul></div>
+<div class="after"><h3>✨ With a homepage like this</h3><ul><li>Menu grouped so choosing is effortless</li><li>Hours once, clearly, with a map</li><li>Book-demo picks, then one tap to call</li></ul></div></div></section>
+<section><h2 class="rv">Book your chair in 10 seconds</h2><p class="lead rv">Try it — this is a live demo of how booking could feel. Pick a service, a day and a time:</p>
+<div class="book rv"><b>1 · Choose a service</b><div class="chips" data-k="service"><button class="chip" type="button">Manicure</button><button class="chip" type="button">Gel / Dip</button><button class="chip" type="button">Spa pedicure</button><button class="chip" type="button">Diamond pedicure</button><button class="chip" type="button">Group party</button></div><b>2 · Pick a day</b><div class="chips" data-k="day"><button class="chip" type="button">Mon</button><button class="chip" type="button">Tue</button><button class="chip" type="button">Wed</button><button class="chip" type="button">Thu</button><button class="chip" type="button">Fri</button><button class="chip" type="button">Sat</button><button class="chip" type="button">Sun</button></div><b>3 · Pick a time</b><div class="chips" data-k="time"><button class="chip" type="button">10:00am</button><button class="chip" type="button">12:00pm</button><button class="chip" type="button">2:00pm</button><button class="chip" type="button">4:00pm</button><button class="chip" type="button">6:00pm</button></div>
+<div class="sum" id="sum">Your picks will show here. Demo only — final booking is confirmed by phone.</div>
+<a class="call" href="tel:+19374338442">📞 Confirm by phone · 937-433-8442</a></div></section>
+
+<section><h2 class="rv">Visit us</h2><div class="visit">
+<div class="card rv"><span class="ic">📍</span><b>Find us</b><p>9338 Dayton Lebanon Pike<br>Dayton, OH 45458</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Elite+Nail+Spa+9338+Dayton+Lebanon+Pike+Dayton+OH+45458" target="_blank" rel="noopener">Open in Google Maps →</a></p></div>
+<div class="card rv"><span class="ic">🕐</span><b>Hours</b><p>Mon–Fri 10am–7:30pm<br>Sat 10am–7pm<br>Sun 11:30am–5:30pm</p></div>
+<div class="card rv"><span class="ic">📞</span><b>Talk to us</b><p>937-433-8442<br>EliteNailSpaDayton@gmail.com</p></div></div></section>
+<footer>Sample preview built to show a possible homepage direction. Details shown are from the business's public listings — confirm services and availability with Elite Nail Spa directly.</footer>
+<div class="sticky"><a class="c1" href="tel:+19374338442">📞 Call 937-433-8442</a><a class="c2" href="#top" onclick="window.scrollTo({top:document.body.scrollHeight*.55,behavior:'smooth'});return false">Book demo</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+let pick={};
+document.querySelectorAll('.chips').forEach(g=>{g.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
+g.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');pick[g.dataset.k]=b.textContent;
+const s=document.getElementById('sum');s.innerHTML='You picked: <b>'+(pick.service||'—')+'</b> · <b>'+(pick.day||'—')+'</b> · <b>'+(pick.time||'—')+'</b><br>Demo only — tap Call below and the shop confirms your spot in seconds.';});});
+</script></body></html>
