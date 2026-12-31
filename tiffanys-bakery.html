@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiffany&#x27;s Bakery — Sample Preview</title><style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Trebuchet MS",sans-serif;background:#fff6f1;color:#43231f;padding-bottom:92px;overflow-x:hidden}
+.samplebar{background:#111;color:#ffe9a8;text-align:center;padding:11px 14px;font-size:13px;font-weight:800;letter-spacing:.04em}
+.hero{position:relative;padding:70px 7vw 60px;background:linear-gradient(150deg,#7c2740,#c94f6d 55%,#f2a65a);color:#fff8f2;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 82% 18%,#ffffff44,transparent 34%),radial-gradient(circle at 8% 92%,#00000033,transparent 30%);animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero>*{position:relative;z-index:2;animation:rise .8s ease both}.badge{display:inline-block;background:#f9dccf;color:#222;padding:7px 15px;border-radius:999px;font-weight:900;font-size:13px;letter-spacing:.12em}
+h1{font-size:clamp(42px,9vw,92px);line-height:.96;margin:18px 0;text-transform:none}.tag{font-size:clamp(17px,2.6vw,22px);max-width:640px;line-height:1.55}
+.rating{margin-top:16px;font-weight:900;font-size:18px}.call{display:inline-block;background:#c94f6d;color:#fff;padding:17px 30px;border-radius:999px;text-decoration:none;font-weight:900;font-size:19px;margin-top:26px;box-shadow:0 14px 34px #0006;transition:.25s}.call:hover{transform:translateY(-3px) scale(1.02)}
+section{padding:52px 7vw;max-width:1100px;margin:auto}h2{font-size:clamp(28px,5vw,44px);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:#f9dccf55;border:2px solid #c94f6d44;border-radius:999px;padding:22px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#c94f6d}.card h3{margin-bottom:8px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.ba{grid-template-columns:1fr}}
+.ba div{padding:24px;border-radius:999px;line-height:1.55}.before{background:#8883;border:2px dashed #888}.after{background:#c94f6d;color:#fff;font-weight:700}
+.demo{background:#f9dccf66;border-radius:999px;padding:26px}.demo label{display:block;font-weight:800;margin:14px 0 6px}
+.demo select,.demo input{width:100%;padding:13px;border-radius:12px;border:2px solid #c94f6d66;font-size:16px;background:#fff;color:#222}
+.demo button{margin-top:18px;background:#c94f6d;color:#fff;border:0;padding:15px 26px;border-radius:999px;font-weight:900;font-size:17px;cursor:pointer}
+#msg{margin-top:14px;font-weight:800}.visit{line-height:1.7;font-size:18px}.visit a{color:#c94f6d;font-weight:900}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#111;padding:12px;display:flex;gap:10px;justify-content:center;z-index:9}
+.sticky a{background:#c94f6d;color:#fff;text-decoration:none;font-weight:900;padding:14px 26px;border-radius:999px;font-size:17px}
+footer{text-align:center;padding:30px 7vw 10px;opacity:.8;font-size:14px;line-height:1.6}</style></head><body>
+<div class="samplebar">SAMPLE PREVIEW — built as a concept by Muhammad Hamza. Not commissioned or endorsed by Tiffany&#x27;s Bakery.</div>
+<header class="hero"><span class="badge">FAMILY OWNED · SINCE 1976</span><h1>Tiffany&#x27;s Bakery</h1><p class="tag">Custom birthday and wedding cakes, a full line of baked goods, hand-dipped ice cream and deli sandwiches — Akron’s family bakery.</p>
+<p class="rating">4.7 ★ · 296 reviews</p><a class="call" href="tel:+13306682253">Call (330) 668-2253</a></header>
+<section><h2>What customers come for</h2><div class="grid"><div class="card"><h3>Custom wedding cakes</h3><p>Tap call to ask about today’s availability.</p></div><div class="card"><h3>Custom birthday cakes</h3><p>Tap call to ask about today’s availability.</p></div><div class="card"><h3>Full line of baked goods</h3><p>Tap call to ask about today’s availability.</p></div><div class="card"><h3>Hand-dipped ice cream</h3><p>Tap call to ask about today’s availability.</p></div><div class="card"><h3>Deli-style lunch sandwiches</h3><p>Tap call to ask about today’s availability.</p></div><div class="card"><h3>Daily cakes — white, yellow, chocolate &amp; red velvet</h3><p>Tap call to ask about today’s availability.</p></div></div></section>
+<section><h2>Before → after</h2><div class="ba"><div class="before"><strong>Before:</strong> Today, the homepage shows three testimonials and contact details — no menu, hours, gallery or cake-ordering info.</div>
+<div class="after"><strong>After:</strong> one fast mobile page with the menu, hours, map, reviews and a tap-to-call button — so a hungry visitor becomes a customer in seconds.</div></div></section>
+<section><h2>Try the cake order enquiry (demo)</h2><div class="demo">
+<label>What are you interested in?</label><select id="item"><option>Custom wedding cakes</option><option>Custom birthday cakes</option><option>Full line of baked goods</option><option>Hand-dipped ice cream</option><option>Deli-style lunch sandwiches</option><option>Daily cakes — white, yellow, chocolate &amp; red velvet</option></select>
+<label>Preferred date</label><input type="date" id="date">
+<button onclick="document.getElementById('msg').textContent='Demo only — on the real site this sends straight to '+document.title.split(' —')[0]+'. Call (330) 668-2253 to order today.'">Send enquiry</button>
+<p id="msg"></p></div></section>
+<section><h2>Visit</h2><p class="visit">620 Ridgewood Crossing Dr, Akron, OH 44333<br>Mon–Sat 7am–7pm · Sun 9am–5pm (per listings)<br>
+<a href="https://www.google.com/maps/search/Tiffany&#x27;s+Bakery+Akron+OH">Open in Google Maps →</a><br>
+Call: <a href="tel:+13306682253">(330) 668-2253</a></p></section>
+<footer>Sample preview concept — not the official website of Tiffany&#x27;s Bakery. Facts shown are from public listings; confirm details by phone.</footer>
+<div class="sticky"><a href="tel:+13306682253">Call (330) 668-2253</a></div></body></html>
